@@ -1,0 +1,114 @@
+{
+  "before_after": {
+    "before": {
+      "documents": 100,
+      "distinct_order_ids": 11,
+      "documents_sharing_an_order_id": 100,
+      "extra_documents_from_reused_ids": 89,
+      "non_standard_status_values": 52,
+      "status_variants": {
+        "COMPLETED": 31,
+        "Completed": 21,
+        "Pending": 16,
+        "Cancelled": 11,
+        "completed": 21
+      },
+      "null_customer_names": 10
+    },
+    "exact_duplicate_rows_removed": 0,
+    "after": {
+      "documents": 100,
+      "distinct_order_ids": 100,
+      "documents_sharing_an_order_id": 0,
+      "non_standard_status_values": 0,
+      "status_values": {
+        "Completed": 73,
+        "Pending": 16,
+        "Cancelled": 11
+      },
+      "null_customer_names": 0,
+      "unknown_customer_names": 10,
+      "non_positive_prices": 0,
+      "bad_date_format": 0,
+      "min_price": 2.54,
+      "max_price": 6.49,
+      "date_range": [
+        "2026-11-12",
+        "2026-12-11"
+      ]
+    }
+  },
+  "pending_count": 16,
+  "pending_first_3": [
+    {
+      "order_id": "ORD-103",
+      "customer_name": "Bob",
+      "coffee_type": "Americano",
+      "price": 5.07,
+      "order_date": "2026-12-04"
+    },
+    {
+      "order_id": "ORD-105",
+      "customer_name": "Bob",
+      "coffee_type": "Mocha",
+      "price": 3.72,
+      "order_date": "2026-11-22"
+    },
+    {
+      "order_id": "ORD-106",
+      "customer_name": "Bob",
+      "coffee_type": "Cappuccino",
+      "price": 6.29,
+      "order_date": "2026-11-20"
+    }
+  ],
+  "projection_first_3": [
+    {
+      "coffee_type": "Mocha",
+      "price": 4.52
+    },
+    {
+      "coffee_type": "Americano",
+      "price": 2.87
+    },
+    {
+      "coffee_type": "Americano",
+      "price": 5.07
+    }
+  ],
+  "top3_price": [
+    {
+      "order_id": "ORD-182",
+      "customer_name": "Frank",
+      "coffee_type": "Cappuccino",
+      "price": 6.49,
+      "status": "Completed"
+    },
+    {
+      "order_id": "ORD-140",
+      "customer_name": "Unknown Customer",
+      "coffee_type": "Cappuccino",
+      "price": 6.48,
+      "status": "Completed"
+    },
+    {
+      "order_id": "ORD-162",
+      "customer_name": "Charlie",
+      "coffee_type": "Latte",
+      "price": 6.47,
+      "status": "Completed"
+    }
+  ],
+  "cancelled_count": 11,
+  "downtown_count": 100,
+  "unknown_customer_count": 10,
+  "orders_per_customer": {
+    "Diana": 11,
+    "Charlie": 15,
+    "Bob": 25,
+    "Frank": 15,
+    "Eve": 9,
+    "Alice": 15,
+    "Unknown Customer": 10
+  }
+}

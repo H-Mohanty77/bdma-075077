@@ -1,0 +1,1302 @@
+[
+    {
+        "order_id": "ORD-108",
+        "customer_name": "Diana",
+        "coffee_type": "Mocha",
+        "price": 4.52,
+        "status": "COMPLETED",
+        "order_date": "2026-11-23",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-101",
+        "customer_name": "Charlie",
+        "coffee_type": "Americano",
+        "price": 2.87,
+        "status": "Completed",
+        "order_date": "2026-12-11",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-102",
+        "customer_name": "Bob",
+        "coffee_type": "Americano",
+        "price": 5.07,
+        "status": "Pending",
+        "order_date": "2026-12-04",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-105",
+        "customer_name": "Bob",
+        "coffee_type": "Mocha",
+        "price": 6.07,
+        "status": "COMPLETED",
+        "order_date": "2026-11-21",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-102",
+        "customer_name": "Bob",
+        "coffee_type": "Mocha",
+        "price": 3.72,
+        "status": "Pending",
+        "order_date": "2026-11-22",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-100",
+        "customer_name": "Bob",
+        "coffee_type": "Cappuccino",
+        "price": 6.29,
+        "status": "Pending",
+        "order_date": "2026-11-20",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-109",
+        "customer_name": "Frank",
+        "coffee_type": "Latte",
+        "price": 5.92,
+        "status": "Cancelled",
+        "order_date": "2026-11-29",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-109",
+        "customer_name": "Charlie",
+        "coffee_type": "Espresso",
+        "price": 6.12,
+        "status": "completed",
+        "order_date": "2026-11-13",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-103",
+        "customer_name": "Diana",
+        "coffee_type": "Latte",
+        "price": 3.02,
+        "status": "completed",
+        "order_date": "2026-11-25",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-109",
+        "customer_name": "Eve",
+        "coffee_type": "Americano",
+        "price": 5.99,
+        "status": "completed",
+        "order_date": "2026-12-09",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-109",
+        "customer_name": "Alice",
+        "coffee_type": "Latte",
+        "price": 5.01,
+        "status": "Cancelled",
+        "order_date": "2026-12-04",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-101",
+        "customer_name": "Diana",
+        "coffee_type": "Americano",
+        "price": 3.46,
+        "status": "Cancelled",
+        "order_date": "2026-11-22",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-110",
+        "customer_name": "Bob",
+        "coffee_type": "Mocha",
+        "price": 5.61,
+        "status": "Cancelled",
+        "order_date": "2026-11-25",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-103",
+        "customer_name": "Alice",
+        "coffee_type": "Americano",
+        "price": 5.91,
+        "status": "Cancelled",
+        "order_date": "2026-11-21",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-103",
+        "customer_name": "Diana",
+        "coffee_type": "Cappuccino",
+        "price": 5.61,
+        "status": "Pending",
+        "order_date": "2026-11-30",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-102",
+        "customer_name": "Bob",
+        "coffee_type": "Cappuccino",
+        "price": 3.28,
+        "status": "COMPLETED",
+        "order_date": "2026-11-21",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-109",
+        "customer_name": "Alice",
+        "coffee_type": "Americano",
+        "price": 3.68,
+        "status": "COMPLETED",
+        "order_date": "2026-11-12",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-104",
+        "customer_name": "Eve",
+        "coffee_type": "Latte",
+        "price": 6.0,
+        "status": "COMPLETED",
+        "order_date": "2026-12-05",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-102",
+        "customer_name": "Charlie",
+        "coffee_type": "Mocha",
+        "price": 3.57,
+        "status": "completed",
+        "order_date": "2026-11-13",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-105",
+        "customer_name": "Frank",
+        "coffee_type": "Cappuccino",
+        "price": 3.41,
+        "status": "Completed",
+        "order_date": "2026-11-24",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-109",
+        "customer_name": "Frank",
+        "coffee_type": "Mocha",
+        "price": 5.79,
+        "status": "COMPLETED",
+        "order_date": "2026-12-09",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-108",
+        "customer_name": "Bob",
+        "coffee_type": "Latte",
+        "price": 4.06,
+        "status": "completed",
+        "order_date": "2026-11-24",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-103",
+        "customer_name": "Bob",
+        "coffee_type": "Latte",
+        "price": 4.76,
+        "status": "COMPLETED",
+        "order_date": "2026-12-10",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-109",
+        "customer_name": null,
+        "coffee_type": "Mocha",
+        "price": 4.37,
+        "status": "COMPLETED",
+        "order_date": "2026-11-14",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-100",
+        "customer_name": "Bob",
+        "coffee_type": "Cappuccino",
+        "price": 3.29,
+        "status": "COMPLETED",
+        "order_date": "2026-11-21",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-108",
+        "customer_name": "Eve",
+        "coffee_type": "Latte",
+        "price": 3.6,
+        "status": "Cancelled",
+        "order_date": "2026-11-15",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-110",
+        "customer_name": "Alice",
+        "coffee_type": "Americano",
+        "price": 5.47,
+        "status": "COMPLETED",
+        "order_date": "2026-12-05",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-103",
+        "customer_name": "Charlie",
+        "coffee_type": "Cappuccino",
+        "price": 2.66,
+        "status": "Pending",
+        "order_date": "2026-11-28",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-102",
+        "customer_name": "Frank",
+        "coffee_type": "Americano",
+        "price": 3.0,
+        "status": "completed",
+        "order_date": "2026-12-07",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-100",
+        "customer_name": "Frank",
+        "coffee_type": "Americano",
+        "price": 4.1,
+        "status": "Completed",
+        "order_date": "2026-11-25",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-104",
+        "customer_name": "Eve",
+        "coffee_type": "Espresso",
+        "price": 3.14,
+        "status": "Cancelled",
+        "order_date": "2026-12-05",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-109",
+        "customer_name": "Diana",
+        "coffee_type": "Latte",
+        "price": 3.74,
+        "status": "completed",
+        "order_date": "2026-11-29",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-108",
+        "customer_name": "Diana",
+        "coffee_type": "Mocha",
+        "price": 3.69,
+        "status": "Pending",
+        "order_date": "2026-11-22",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-106",
+        "customer_name": null,
+        "coffee_type": "Mocha",
+        "price": 4.28,
+        "status": "Completed",
+        "order_date": "2026-11-23",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-107",
+        "customer_name": "Diana",
+        "coffee_type": "Cappuccino",
+        "price": 3.0,
+        "status": "COMPLETED",
+        "order_date": "2026-11-13",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-108",
+        "customer_name": null,
+        "coffee_type": "Espresso",
+        "price": 2.54,
+        "status": "completed",
+        "order_date": "2026-11-23",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-110",
+        "customer_name": "Charlie",
+        "coffee_type": "Mocha",
+        "price": 5.2,
+        "status": "COMPLETED",
+        "order_date": "2026-12-08",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-109",
+        "customer_name": "Alice",
+        "coffee_type": "Espresso",
+        "price": 3.17,
+        "status": "COMPLETED",
+        "order_date": "2026-11-20",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-110",
+        "customer_name": "Charlie",
+        "coffee_type": "Latte",
+        "price": 6.18,
+        "status": "completed",
+        "order_date": "2026-11-24",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-110",
+        "customer_name": null,
+        "coffee_type": "Cappuccino",
+        "price": 6.48,
+        "status": "COMPLETED",
+        "order_date": "2026-11-21",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-101",
+        "customer_name": "Charlie",
+        "coffee_type": "Espresso",
+        "price": 3.72,
+        "status": "completed",
+        "order_date": "2026-12-05",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-101",
+        "customer_name": "Eve",
+        "coffee_type": "Americano",
+        "price": 4.88,
+        "status": "COMPLETED",
+        "order_date": "2026-11-18",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-102",
+        "customer_name": "Eve",
+        "coffee_type": "Espresso",
+        "price": 3.79,
+        "status": "Completed",
+        "order_date": "2026-11-17",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-109",
+        "customer_name": "Alice",
+        "coffee_type": "Espresso",
+        "price": 5.19,
+        "status": "Completed",
+        "order_date": "2026-11-12",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-109",
+        "customer_name": "Charlie",
+        "coffee_type": "Latte",
+        "price": 3.0,
+        "status": "COMPLETED",
+        "order_date": "2026-11-30",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-110",
+        "customer_name": "Alice",
+        "coffee_type": "Espresso",
+        "price": 2.59,
+        "status": "Pending",
+        "order_date": "2026-11-13",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-103",
+        "customer_name": "Bob",
+        "coffee_type": "Americano",
+        "price": 3.56,
+        "status": "completed",
+        "order_date": "2026-11-29",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-108",
+        "customer_name": "Bob",
+        "coffee_type": "Americano",
+        "price": 3.15,
+        "status": "Completed",
+        "order_date": "2026-11-26",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-102",
+        "customer_name": "Frank",
+        "coffee_type": "Espresso",
+        "price": 5.66,
+        "status": "Cancelled",
+        "order_date": "2026-11-27",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-104",
+        "customer_name": "Bob",
+        "coffee_type": "Cappuccino",
+        "price": 5.29,
+        "status": "Pending",
+        "order_date": "2026-11-20",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-100",
+        "customer_name": "Bob",
+        "coffee_type": "Espresso",
+        "price": 6.17,
+        "status": "COMPLETED",
+        "order_date": "2026-12-08",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-110",
+        "customer_name": "Alice",
+        "coffee_type": "Latte",
+        "price": 4.18,
+        "status": "completed",
+        "order_date": "2026-12-07",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-105",
+        "customer_name": "Charlie",
+        "coffee_type": "Espresso",
+        "price": 5.9,
+        "status": "completed",
+        "order_date": "2026-12-06",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-106",
+        "customer_name": "Frank",
+        "coffee_type": "Cappuccino",
+        "price": 3.82,
+        "status": "completed",
+        "order_date": "2026-11-15",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-102",
+        "customer_name": "Charlie",
+        "coffee_type": "Latte",
+        "price": 6.3,
+        "status": "Pending",
+        "order_date": "2026-11-13",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-107",
+        "customer_name": "Eve",
+        "coffee_type": "Latte",
+        "price": 5.52,
+        "status": "Completed",
+        "order_date": "2026-11-15",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-104",
+        "customer_name": "Alice",
+        "coffee_type": "Latte",
+        "price": 3.05,
+        "status": "completed",
+        "order_date": "2026-11-30",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-100",
+        "customer_name": "Alice",
+        "coffee_type": "Mocha",
+        "price": 3.2,
+        "status": "COMPLETED",
+        "order_date": "2026-11-20",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-108",
+        "customer_name": "Eve",
+        "coffee_type": "Americano",
+        "price": 5.18,
+        "status": "Pending",
+        "order_date": "2026-12-06",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-100",
+        "customer_name": "Bob",
+        "coffee_type": "Latte",
+        "price": 4.92,
+        "status": "Pending",
+        "order_date": "2026-11-30",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-107",
+        "customer_name": "Bob",
+        "coffee_type": "Latte",
+        "price": 3.8,
+        "status": "COMPLETED",
+        "order_date": "2026-11-20",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-106",
+        "customer_name": "Charlie",
+        "coffee_type": "Latte",
+        "price": 6.47,
+        "status": "Completed",
+        "order_date": "2026-11-26",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-102",
+        "customer_name": "Alice",
+        "coffee_type": "Mocha",
+        "price": 3.56,
+        "status": "Completed",
+        "order_date": "2026-11-27",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-100",
+        "customer_name": "Frank",
+        "coffee_type": "Espresso",
+        "price": 4.25,
+        "status": "Completed",
+        "order_date": "2026-12-01",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-104",
+        "customer_name": null,
+        "coffee_type": "Espresso",
+        "price": 5.54,
+        "status": "COMPLETED",
+        "order_date": "2026-12-09",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-101",
+        "customer_name": null,
+        "coffee_type": "Mocha",
+        "price": 5.18,
+        "status": "Completed",
+        "order_date": "2026-11-22",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-110",
+        "customer_name": null,
+        "coffee_type": "Mocha",
+        "price": 6.05,
+        "status": "COMPLETED",
+        "order_date": "2026-12-05",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-107",
+        "customer_name": "Frank",
+        "coffee_type": "Mocha",
+        "price": 3.31,
+        "status": "completed",
+        "order_date": "2026-11-30",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-101",
+        "customer_name": "Charlie",
+        "coffee_type": "Latte",
+        "price": 4.21,
+        "status": "COMPLETED",
+        "order_date": "2026-11-24",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-100",
+        "customer_name": "Bob",
+        "coffee_type": "Cappuccino",
+        "price": 6.01,
+        "status": "Completed",
+        "order_date": "2026-12-03",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-106",
+        "customer_name": "Alice",
+        "coffee_type": "Mocha",
+        "price": 4.84,
+        "status": "Completed",
+        "order_date": "2026-11-26",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-100",
+        "customer_name": "Frank",
+        "coffee_type": "Latte",
+        "price": 4.9,
+        "status": "Completed",
+        "order_date": "2026-11-19",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-107",
+        "customer_name": "Diana",
+        "coffee_type": "Cappuccino",
+        "price": 3.61,
+        "status": "completed",
+        "order_date": "2026-11-19",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-104",
+        "customer_name": "Charlie",
+        "coffee_type": "Mocha",
+        "price": 5.32,
+        "status": "COMPLETED",
+        "order_date": "2026-11-15",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-110",
+        "customer_name": "Bob",
+        "coffee_type": "Cappuccino",
+        "price": 3.13,
+        "status": "Completed",
+        "order_date": "2026-11-26",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-105",
+        "customer_name": "Frank",
+        "coffee_type": "Mocha",
+        "price": 4.84,
+        "status": "completed",
+        "order_date": "2026-11-21",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-105",
+        "customer_name": "Bob",
+        "coffee_type": "Espresso",
+        "price": 3.86,
+        "status": "completed",
+        "order_date": "2026-11-12",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-109",
+        "customer_name": "Frank",
+        "coffee_type": "Mocha",
+        "price": 6.41,
+        "status": "COMPLETED",
+        "order_date": "2026-11-26",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-103",
+        "customer_name": "Diana",
+        "coffee_type": "Cappuccino",
+        "price": 4.5,
+        "status": "COMPLETED",
+        "order_date": "2026-12-09",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-103",
+        "customer_name": "Charlie",
+        "coffee_type": "Americano",
+        "price": 5.46,
+        "status": "COMPLETED",
+        "order_date": "2026-12-05",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-104",
+        "customer_name": "Alice",
+        "coffee_type": "Latte",
+        "price": 2.73,
+        "status": "Pending",
+        "order_date": "2026-12-06",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-104",
+        "customer_name": "Frank",
+        "coffee_type": "Cappuccino",
+        "price": 6.49,
+        "status": "Completed",
+        "order_date": "2026-12-01",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-108",
+        "customer_name": "Bob",
+        "coffee_type": "Americano",
+        "price": 4.22,
+        "status": "Pending",
+        "order_date": "2026-11-21",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-105",
+        "customer_name": "Bob",
+        "coffee_type": "Americano",
+        "price": 5.03,
+        "status": "COMPLETED",
+        "order_date": "2026-12-07",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-110",
+        "customer_name": null,
+        "coffee_type": "Mocha",
+        "price": 2.98,
+        "status": "Completed",
+        "order_date": "2026-11-29",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-103",
+        "customer_name": null,
+        "coffee_type": "Mocha",
+        "price": 3.65,
+        "status": "Completed",
+        "order_date": "2026-11-19",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-100",
+        "customer_name": "Bob",
+        "coffee_type": "Americano",
+        "price": 5.67,
+        "status": "Cancelled",
+        "order_date": "2026-12-06",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-106",
+        "customer_name": "Bob",
+        "coffee_type": "Espresso",
+        "price": 2.74,
+        "status": "COMPLETED",
+        "order_date": "2026-12-01",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-109",
+        "customer_name": "Bob",
+        "coffee_type": "Cappuccino",
+        "price": 4.72,
+        "status": "Cancelled",
+        "order_date": "2026-11-12",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-103",
+        "customer_name": "Alice",
+        "coffee_type": "Americano",
+        "price": 6.2,
+        "status": "Pending",
+        "order_date": "2026-11-27",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-104",
+        "customer_name": "Bob",
+        "coffee_type": "Cappuccino",
+        "price": 2.92,
+        "status": "COMPLETED",
+        "order_date": "2026-11-27",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-106",
+        "customer_name": "Eve",
+        "coffee_type": "Espresso",
+        "price": 3.54,
+        "status": "COMPLETED",
+        "order_date": "2026-11-13",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-105",
+        "customer_name": "Alice",
+        "coffee_type": "Latte",
+        "price": 2.77,
+        "status": "Completed",
+        "order_date": "2026-11-23",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-110",
+        "customer_name": "Diana",
+        "coffee_type": "Cappuccino",
+        "price": 4.49,
+        "status": "Completed",
+        "order_date": "2026-12-02",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-102",
+        "customer_name": "Frank",
+        "coffee_type": "Latte",
+        "price": 5.6,
+        "status": "Pending",
+        "order_date": "2026-11-30",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-108",
+        "customer_name": "Bob",
+        "coffee_type": "Mocha",
+        "price": 5.02,
+        "status": "Pending",
+        "order_date": "2026-11-30",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-103",
+        "customer_name": "Frank",
+        "coffee_type": "Latte",
+        "price": 5.18,
+        "status": "completed",
+        "order_date": "2026-12-10",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-103",
+        "customer_name": null,
+        "coffee_type": "Cappuccino",
+        "price": 4.54,
+        "status": "Cancelled",
+        "order_date": "2026-12-10",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-103",
+        "customer_name": "Diana",
+        "coffee_type": "Cappuccino",
+        "price": 5.65,
+        "status": "completed",
+        "order_date": "2026-12-04",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    },
+    {
+        "order_id": "ORD-103",
+        "customer_name": "Charlie",
+        "coffee_type": "Americano",
+        "price": 5.64,
+        "status": "COMPLETED",
+        "order_date": "2026-11-17",
+        "shop_info": {
+            "shop_id": "SHOP-01",
+            "location": "Downtown",
+            "barista": "Sarah"
+        }
+    }
+]
