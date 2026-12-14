@@ -1,19 +1,18 @@
-# Environment variables and credentials
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# Python
+# Python files
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 
-# Node.js
-node_modules/
-
-# Mac
+# Mac system files
 .DS_Store
 
 # Logs
 *.log
+.git-backup/
+
