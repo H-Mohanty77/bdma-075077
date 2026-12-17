@@ -1,0 +1,182 @@
+{
+  "source_file": "raw_data.csv",
+  "source_sha256": "df1f4ad2027a5a14c3a33932ef0d4054565ff88adf92b7f263601b70fdc6f3f3",
+  "raw_rows": 8807,
+  "raw_columns": [
+    "show_id",
+    "type",
+    "title",
+    "director",
+    "cast",
+    "country",
+    "date_added",
+    "release_year",
+    "rating",
+    "duration",
+    "listed_in",
+    "description"
+  ],
+  "raw_missing": {
+    "show_id": 0,
+    "type": 0,
+    "title": 0,
+    "director": 2634,
+    "cast": 825,
+    "country": 831,
+    "date_added": 10,
+    "release_year": 0,
+    "rating": 4,
+    "duration": 3,
+    "listed_in": 0,
+    "description": 0
+  },
+  "raw_exact_duplicate_rows": 0,
+  "raw_duplicate_id_rows": 0,
+  "rating_duration_repairs": [
+    {
+      "show_id": "s5542",
+      "raw_rating": "74 min",
+      "repaired_duration": "74 min"
+    },
+    {
+      "show_id": "s5795",
+      "raw_rating": "84 min",
+      "repaired_duration": "84 min"
+    },
+    {
+      "show_id": "s5814",
+      "raw_rating": "66 min",
+      "repaired_duration": "66 min"
+    }
+  ],
+  "unparseable_dates": [],
+  "unparseable_duration": [],
+  "cleaned_rows": 8807,
+  "cleaned_fields": [
+    "show_id",
+    "type",
+    "title",
+    "director",
+    "cast",
+    "countries",
+    "genres",
+    "date_added",
+    "added_year",
+    "release_year",
+    "rating",
+    "duration_minutes",
+    "season_count",
+    "description"
+  ],
+  "unique_ids": 8807,
+  "cleaned_missing": {
+    "show_id": 0,
+    "type": 0,
+    "title": 0,
+    "director": 2634,
+    "cast": 825,
+    "countries": 831,
+    "genres": 0,
+    "date_added": 10,
+    "added_year": 10,
+    "release_year": 0,
+    "rating": 7,
+    "duration_minutes": 2676,
+    "season_count": 6131,
+    "description": 0
+  },
+  "type_counts": {
+    "Movie": 6131,
+    "TV Show": 2676
+  },
+  "added_years": {
+    "n": 8797,
+    "min": 2008,
+    "max": 2021,
+    "mean": 2018.87188814,
+    "median": 2019
+  },
+  "negative_gap_count": 14,
+  "genre_associations": 19323,
+  "country_associations": 10012,
+  "genre_titles_with_metadata": 8807,
+  "country_titles_with_metadata": 7976,
+  "normalized_workbook_audit": {
+    "file": "normalized_data.xlsx",
+    "sha256": "310a6651386fcd0ffee9ffc1126dbc7d39d20c9c1102a2625cd647ea385311c3",
+    "sheets": [
+      "Titles",
+      "Genres",
+      "Title_Genre",
+      "Countries",
+      "Title_Country",
+      "Actors",
+      "Title_Cast",
+      "Directors",
+      "Title_Director",
+      "Data_Dictionary",
+      "Cleaning_Log"
+    ],
+    "title_rows": 8807,
+    "unique_title_ids": 8807,
+    "missing_source_ids": [],
+    "extra_ids": [],
+    "title_text_mismatches": [
+      "s1196",
+      "s2752",
+      "s3963",
+      "s3997",
+      "s4523",
+      "s5657",
+      "s622",
+      "s6439"
+    ],
+    "title_field_mismatch_counts": {
+      "title": 8
+    },
+    "relationships": {
+      "Genres": {
+        "dimension_rows": 42,
+        "duplicate_dimension_ids": 0,
+        "bridge_rows": 19323,
+        "duplicate_bridge_pairs": 0,
+        "orphan_title_links": 0,
+        "orphan_dimension_links": 0,
+        "titles_with_association_differences_vs_source": 0,
+        "example_mismatch_ids": []
+      },
+      "Countries": {
+        "dimension_rows": 122,
+        "duplicate_dimension_ids": 0,
+        "bridge_rows": 10012,
+        "duplicate_bridge_pairs": 0,
+        "orphan_title_links": 0,
+        "orphan_dimension_links": 0,
+        "titles_with_association_differences_vs_source": 0,
+        "example_mismatch_ids": []
+      },
+      "Actors": {
+        "dimension_rows": 36439,
+        "duplicate_dimension_ids": 0,
+        "bridge_rows": 64124,
+        "duplicate_bridge_pairs": 0,
+        "orphan_title_links": 0,
+        "orphan_dimension_links": 0,
+        "titles_with_association_differences_vs_source": 0,
+        "example_mismatch_ids": []
+      },
+      "Directors": {
+        "dimension_rows": 4993,
+        "duplicate_dimension_ids": 0,
+        "bridge_rows": 6977,
+        "duplicate_bridge_pairs": 0,
+        "orphan_title_links": 0,
+        "orphan_dimension_links": 0,
+        "titles_with_association_differences_vs_source": 0,
+        "example_mismatch_ids": []
+      }
+    }
+  },
+  "cleaned_csv_sha256": "de5b2f590f00af69f56af0ff636b34adfa00e66009e344bd34dc3f7298147ef3",
+  "cleaned_jsonl_sha256": "bc0a5e0831f2af0fd6a35f9d03914318e43466b20a367bd6b5249191d510cacd"
+}
