@@ -40,7 +40,7 @@ All five submitted pipelines were rerun on the complete collection in the connec
 | `04_top_customers.js` | Customer 18102 leads (£349,164.35), followed by 14646 and 14156. Prioritise high-value buyers for retention initiatives. |
 | `05_repeat_customer_analysis.js` | 2,893 of 4,312 identified customers are repeat buyers (67.09%); their revenue is £8,301,929.26, or 94.36% of identified-customer revenue (£8,798,233.73). |
 
-`mongodb_verified_results.json` records the observed live outputs and the independent reconciliation of every query against the cleaned CSV. `Assigment 2.docx` includes the updated analysis and limitations. The original screenshots are retained only as **historical preview evidence**, not the full-data result; the older 100,000-row preview and 47% repeat figure are superseded.
+`mongodb_verified_results.json` records the observed live outputs and the independent reconciliation of every query against the cleaned CSV. `Assigment 2.docx` includes the updated analysis and limitations. The nine full-dataset MongoDB shell screenshots in `Assignment_2_Screenshots/` (SS06 to SS10, including continuation images), also embedded in `All_Queries.docx`, document the verified execution. The earlier 100,000-row preview and 47% repeat figure are superseded. The screenshots show the query and visible results; the JSON provides the complete reconciled outputs.
 
 ## How to run
 
