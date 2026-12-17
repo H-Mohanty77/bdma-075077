@@ -1,0 +1,113 @@
+{
+  "source": {
+    "title": "Online Retail II",
+    "author": "Daqing Chen",
+    "year": 2012,
+    "url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+    "doi": "10.24432/C5CG6D",
+    "licence": "CC BY 4.0",
+    "sheet": "Year 2009-2010"
+  },
+  "raw_file_sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb",
+  "before": {
+    "rows": 525461,
+    "missing_by_field": {
+      "Invoice": 0,
+      "StockCode": 0,
+      "Description": 2928,
+      "Quantity": 0,
+      "InvoiceDate": 0,
+      "Price": 0,
+      "Customer ID": 107927,
+      "Country": 0
+    },
+    "exact_duplicate_rows": 6865
+  },
+  "actual_counts": {
+    "raw_rows": 525461,
+    "exact_duplicate_rows_removed": 6865,
+    "cancellation_rows_removed": 10182,
+    "invalid_rows_removed": 3684,
+    "cleaned_rows": 504730,
+    "cleaned_missing_customer_id": 103814
+  },
+  "reported_counts": {
+    "raw_rows": 525461,
+    "exact_duplicate_rows_removed": 6865,
+    "cancellation_rows_removed": 10182,
+    "invalid_rows_removed": 3684,
+    "cleaned_rows": 504730,
+    "cleaned_missing_customer_id": 103814
+  },
+  "invalid_reasons_overlapping": {
+    "invalid_dates": 0,
+    "nonpositive_or_invalid_quantities": 2121,
+    "nonpositive_or_invalid_prices": 3684,
+    "any_invalid_row": 3684
+  },
+  "rows_after_each_step": {
+    "raw": 525461,
+    "deduplicated": 518596,
+    "cancellations_removed": 508414,
+    "cleaned": 504730
+  },
+  "text_cells_trimmed": {
+    "Invoice": 0,
+    "StockCode": 1,
+    "Description": 96583,
+    "Country": 0
+  },
+  "after_missing_by_field": {
+    "Invoice": 0,
+    "StockCode": 0,
+    "Description": 0,
+    "Quantity": 0,
+    "InvoiceDate": 0,
+    "Price": 0,
+    "Customer ID": 103814,
+    "Country": 0,
+    "Revenue": 0
+  },
+  "validation": {
+    "remaining_exact_duplicates": 0,
+    "remaining_cancellation_rows": 0,
+    "invalid_invoice_dates": 0,
+    "invalid_quantity": 0,
+    "invalid_price": 0,
+    "revenue_formula_mismatches_to_2_decimals": 0,
+    "missing_required_fields": 0,
+    "nonempty_required_text_failures": 0,
+    "row_count_reconciles": true,
+    "reported_counts_match": true,
+    "zero_revenue_due_to_rounding": 14
+  },
+  "cleaned_totals": {
+    "revenue_gbp": 10271762.65,
+    "units_sold": 5812947,
+    "identified_customers": 4312,
+    "countries": 40,
+    "first_date": "2009-12-01 07:45:00",
+    "last_date": "2010-12-09 20:01:00",
+    "max_quantity": 19152,
+    "min_unit_price_gbp": 0.001,
+    "max_unit_price_gbp": 25111.09,
+    "max_line_revenue_gbp": 25111.09
+  },
+  "comparison_with_submitted_file": {
+    "submitted_rows": 504730,
+    "row_count_matches": true,
+    "mismatches_by_column": {
+      "Invoice": 0,
+      "StockCode": 0,
+      "Description": 46,
+      "Quantity": 0,
+      "InvoiceDate": 0,
+      "Price": 0,
+      "Customer ID": 0,
+      "Country": 0,
+      "Revenue": 0
+    },
+    "description_mismatches_after_correcting_pound_symbol_encoding": 0
+  },
+  "cleaned_csv_sha256": "1df782e4b816c590e9024da61c82f035c9c49b5e7864bdb19e79bf5b1bc7c2db"
+}
