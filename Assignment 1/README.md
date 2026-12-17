@@ -1,4 +1,4 @@
-# MongoDB Basics & Data Preparation — Coffee Shop Orders
+# MongoDB Basics & Data Preparation - Coffee Shop Orders
 
 **Author:** Himanshu Mohanty | **Roll No.:** 075077 | **Section:** L
 
