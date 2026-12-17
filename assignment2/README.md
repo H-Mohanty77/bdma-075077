@@ -39,3 +39,7 @@ This project analyzes the **Online Retail II (2009–2010)** dataset using **Mon
 1. Open **MongoDB Compass** and create a database named `OnlineRetailDB` with a collection named `retail_transactions`.
 2. Import `online_retail_2009_2010.csv` into the collection.
 3. Go to the **Aggregations** tab, paste any pipeline from the query files, and run it. *(Note: Turn off Compass preview sampling to run queries across all 504,730 documents).*
+
+## AI Usage
+
+ChatGPT was used to convert the existing MongoDB queries into runnable JavaScript files and develop and test the data cleaning and validation script.

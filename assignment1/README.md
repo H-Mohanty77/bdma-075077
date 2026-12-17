@@ -24,3 +24,8 @@ This repository contains the datasets, Python cleaning pipeline, MongoDB shell s
 
 ### 1. Run the Python Cleaning Pipeline
 Requires Python 3.x (no external packages needed):
+
+
+## AI Usage
+
+ChatGPT was used to review the assignment, check submission requirements and suggest improvements.
