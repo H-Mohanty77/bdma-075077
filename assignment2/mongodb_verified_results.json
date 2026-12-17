@@ -1,0 +1,758 @@
+{
+  "execution_note": "Five original pipelines executed against OnlineRetailDB.retail_transactions through connected MongoDB Compass shell, 17 December 2026. The live results recorded below are the observed console outputs; the separate full tables are independent calculations from the repository CSV, verified against the observed results. No preview sampling.",
+  "live_mongodb_observed": {
+    "countDocuments": 504730,
+    "overall_sales": {
+      "totalRecords": 504730,
+      "totalQuantitySold": 5812947,
+      "totalRevenue": 10271762.65,
+      "averageProductPrice": 4.27,
+      "uniqueCustomerCount": 4312
+    },
+    "countries": {
+      "count": 40,
+      "sum_revenue": 10271762.65,
+      "top7_columns": [
+        "country",
+        "totalRevenue",
+        "totalQuantity",
+        "invoiceCount",
+        "customerCount"
+      ],
+      "top7": [
+        [
+          "United Kingdom",
+          8812311.82,
+          4702280,
+          19290,
+          3969
+        ],
+        [
+          "EIRE",
+          380909.57,
+          193047,
+          348,
+          5
+        ],
+        [
+          "Netherlands",
+          268784.35,
+          183615,
+          135,
+          22
+        ],
+        [
+          "Germany",
+          202025.39,
+          108615,
+          347,
+          67
+        ],
+        [
+          "France",
+          147103.14,
+          163029,
+          241,
+          47
+        ],
+        [
+          "Sweden",
+          53501.99,
+          52555,
+          69,
+          16
+        ],
+        [
+          "Denmark",
+          50906.85,
+          229690,
+          26,
+          9
+        ]
+      ]
+    },
+    "months": {
+      "count": 13,
+      "sum_revenue": 10271762.65,
+      "columns": [
+        "month",
+        "monthlyRevenue"
+      ],
+      "values": [
+        [
+          "2009-12",
+          822483.95
+        ],
+        [
+          "2010-01",
+          651155.11
+        ],
+        [
+          "2010-02",
+          551504.72
+        ],
+        [
+          "2010-03",
+          830915.26
+        ],
+        [
+          "2010-04",
+          678875.25
+        ],
+        [
+          "2010-05",
+          657705.5
+        ],
+        [
+          "2010-06",
+          749537.31
+        ],
+        [
+          "2010-07",
+          648810.27
+        ],
+        [
+          "2010-08",
+          695251.91
+        ],
+        [
+          "2010-09",
+          921696.99
+        ],
+        [
+          "2010-10",
+          1161902.22
+        ],
+        [
+          "2010-11",
+          1464293.14
+        ],
+        [
+          "2010-12",
+          437631.02
+        ]
+      ]
+    },
+    "top_customers": {
+      "returned_count": 20,
+      "top6_columns": [
+        "customerID",
+        "country",
+        "totalRevenue",
+        "totalQuantity",
+        "purchaseCount"
+      ],
+      "top6": [
+        [
+          18102,
+          "United Kingdom",
+          349164.35,
+          124216,
+          89
+        ],
+        [
+          14646,
+          "Netherlands",
+          248396.5,
+          170278,
+          78
+        ],
+        [
+          14156,
+          "EIRE",
+          196549.74,
+          108105,
+          102
+        ],
+        [
+          14911,
+          "EIRE",
+          152121.22,
+          69709,
+          205
+        ],
+        [
+          13694,
+          "United Kingdom",
+          131443.19,
+          125893,
+          94
+        ],
+        [
+          17511,
+          "United Kingdom",
+          84541.17,
+          55107,
+          31
+        ]
+      ]
+    },
+    "repeat_customers": {
+      "totalCustomers": 4312,
+      "repeatCustomers": 2893,
+      "oneTimeCustomers": 1419,
+      "repeatCustomerPercentage": 67.09,
+      "repeatCustomerRevenue": 8301929.26,
+      "oneTimeCustomerRevenue": 496304.47
+    }
+  },
+  "independent_csv_reconciliation": {
+    "overall_sales": {
+      "totalRecords": 504730,
+      "totalQuantitySold": 5812947,
+      "totalRevenue": 10271762.65,
+      "averageProductPrice": 4.27,
+      "uniqueCustomerCount": 4312
+    },
+    "all_countries": [
+      {
+        "country": "United Kingdom",
+        "totalRevenue": 8812311.82,
+        "totalQuantity": 4702280,
+        "invoiceCount": 19290,
+        "customerCount": 3969
+      },
+      {
+        "country": "EIRE",
+        "totalRevenue": 380909.57,
+        "totalQuantity": 193047,
+        "invoiceCount": 348,
+        "customerCount": 5
+      },
+      {
+        "country": "Netherlands",
+        "totalRevenue": 268784.35,
+        "totalQuantity": 183615,
+        "invoiceCount": 135,
+        "customerCount": 22
+      },
+      {
+        "country": "Germany",
+        "totalRevenue": 202025.39,
+        "totalQuantity": 108615,
+        "invoiceCount": 347,
+        "customerCount": 67
+      },
+      {
+        "country": "France",
+        "totalRevenue": 147103.14,
+        "totalQuantity": 163029,
+        "invoiceCount": 241,
+        "customerCount": 47
+      },
+      {
+        "country": "Sweden",
+        "totalRevenue": 53501.99,
+        "totalQuantity": 52555,
+        "invoiceCount": 69,
+        "customerCount": 16
+      },
+      {
+        "country": "Denmark",
+        "totalRevenue": 50906.85,
+        "totalQuantity": 229690,
+        "invoiceCount": 26,
+        "customerCount": 9
+      },
+      {
+        "country": "Spain",
+        "totalRevenue": 47568.65,
+        "totalQuantity": 22841,
+        "invoiceCount": 66,
+        "customerCount": 25
+      },
+      {
+        "country": "Switzerland",
+        "totalRevenue": 43921.39,
+        "totalQuantity": 22255,
+        "invoiceCount": 40,
+        "customerCount": 14
+      },
+      {
+        "country": "Australia",
+        "totalRevenue": 31446.8,
+        "totalQuantity": 20189,
+        "invoiceCount": 40,
+        "customerCount": 15
+      },
+      {
+        "country": "Channel Islands",
+        "totalRevenue": 24546.32,
+        "totalQuantity": 11991,
+        "invoiceCount": 30,
+        "customerCount": 11
+      },
+      {
+        "country": "Belgium",
+        "totalRevenue": 24537.58,
+        "totalQuantity": 12059,
+        "invoiceCount": 52,
+        "customerCount": 17
+      },
+      {
+        "country": "Portugal",
+        "totalRevenue": 24265.0,
+        "totalQuantity": 12148,
+        "invoiceCount": 41,
+        "customerCount": 18
+      },
+      {
+        "country": "Norway",
+        "totalRevenue": 23944.18,
+        "totalQuantity": 7867,
+        "invoiceCount": 11,
+        "customerCount": 5
+      },
+      {
+        "country": "Italy",
+        "totalRevenue": 15052.73,
+        "totalQuantity": 7364,
+        "invoiceCount": 28,
+        "customerCount": 11
+      },
+      {
+        "country": "Greece",
+        "totalRevenue": 14335.67,
+        "totalQuantity": 6167,
+        "invoiceCount": 13,
+        "customerCount": 4
+      },
+      {
+        "country": "Austria",
+        "totalRevenue": 13414.33,
+        "totalQuantity": 6697,
+        "invoiceCount": 28,
+        "customerCount": 10
+      },
+      {
+        "country": "Cyprus",
+        "totalRevenue": 11347.1,
+        "totalQuantity": 4610,
+        "invoiceCount": 21,
+        "customerCount": 7
+      },
+      {
+        "country": "Japan",
+        "totalRevenue": 9722.02,
+        "totalQuantity": 7311,
+        "invoiceCount": 16,
+        "customerCount": 6
+      },
+      {
+        "country": "United Arab Emirates",
+        "totalRevenue": 9195.35,
+        "totalQuantity": 6339,
+        "invoiceCount": 13,
+        "customerCount": 4
+      },
+      {
+        "country": "Hong Kong",
+        "totalRevenue": 8202.52,
+        "totalQuantity": 2308,
+        "invoiceCount": 4,
+        "customerCount": 0
+      },
+      {
+        "country": "Finland",
+        "totalRevenue": 7379.46,
+        "totalQuantity": 3671,
+        "invoiceCount": 16,
+        "customerCount": 7
+      },
+      {
+        "country": "Unspecified",
+        "totalRevenue": 6186.22,
+        "totalQuantity": 3434,
+        "invoiceCount": 11,
+        "customerCount": 4
+      },
+      {
+        "country": "Malta",
+        "totalRevenue": 5373.5,
+        "totalQuantity": 1549,
+        "invoiceCount": 4,
+        "customerCount": 1
+      },
+      {
+        "country": "Lithuania",
+        "totalRevenue": 4892.68,
+        "totalQuantity": 2306,
+        "invoiceCount": 6,
+        "customerCount": 1
+      },
+      {
+        "country": "USA",
+        "totalRevenue": 4786.47,
+        "totalQuantity": 2806,
+        "invoiceCount": 15,
+        "customerCount": 6
+      },
+      {
+        "country": "Singapore",
+        "totalRevenue": 4037.77,
+        "totalQuantity": 1753,
+        "invoiceCount": 4,
+        "customerCount": 1
+      },
+      {
+        "country": "RSA",
+        "totalRevenue": 3802.01,
+        "totalQuantity": 1619,
+        "invoiceCount": 3,
+        "customerCount": 1
+      },
+      {
+        "country": "Poland",
+        "totalRevenue": 3567.8,
+        "totalQuantity": 2144,
+        "invoiceCount": 10,
+        "customerCount": 2
+      },
+      {
+        "country": "Israel",
+        "totalRevenue": 3199.4,
+        "totalQuantity": 1132,
+        "invoiceCount": 2,
+        "customerCount": 2
+      },
+      {
+        "country": "Thailand",
+        "totalRevenue": 3070.54,
+        "totalQuantity": 2552,
+        "invoiceCount": 2,
+        "customerCount": 1
+      },
+      {
+        "country": "Bahrain",
+        "totalRevenue": 2355.65,
+        "totalQuantity": 1025,
+        "invoiceCount": 7,
+        "customerCount": 2
+      },
+      {
+        "country": "Iceland",
+        "totalRevenue": 1323.32,
+        "totalQuantity": 828,
+        "invoiceCount": 2,
+        "customerCount": 1
+      },
+      {
+        "country": "Bermuda",
+        "totalRevenue": 1253.14,
+        "totalQuantity": 2798,
+        "invoiceCount": 1,
+        "customerCount": 0
+      },
+      {
+        "country": "Canada",
+        "totalRevenue": 1216.66,
+        "totalQuantity": 894,
+        "invoiceCount": 2,
+        "customerCount": 1
+      },
+      {
+        "country": "Korea",
+        "totalRevenue": 1118.51,
+        "totalQuantity": 700,
+        "invoiceCount": 2,
+        "customerCount": 2
+      },
+      {
+        "country": "West Indies",
+        "totalRevenue": 536.41,
+        "totalQuantity": 395,
+        "invoiceCount": 1,
+        "customerCount": 1
+      },
+      {
+        "country": "Brazil",
+        "totalRevenue": 268.27,
+        "totalQuantity": 189,
+        "invoiceCount": 1,
+        "customerCount": 1
+      },
+      {
+        "country": "Lebanon",
+        "totalRevenue": 211.7,
+        "totalQuantity": 72,
+        "invoiceCount": 1,
+        "customerCount": 0
+      },
+      {
+        "country": "Nigeria",
+        "totalRevenue": 140.39,
+        "totalQuantity": 103,
+        "invoiceCount": 2,
+        "customerCount": 1
+      }
+    ],
+    "all_months": [
+      {
+        "month": "2009-12",
+        "monthlyRevenue": 822483.95,
+        "totalQuantity": 425461,
+        "invoiceCount": 1682,
+        "customerCount": 955
+      },
+      {
+        "month": "2010-01",
+        "monthlyRevenue": 651155.11,
+        "totalQuantity": 390672,
+        "invoiceCount": 1105,
+        "customerCount": 720
+      },
+      {
+        "month": "2010-02",
+        "monthlyRevenue": 551504.72,
+        "totalQuantity": 381879,
+        "invoiceCount": 1201,
+        "customerCount": 772
+      },
+      {
+        "month": "2010-03",
+        "monthlyRevenue": 830915.26,
+        "totalQuantity": 526026,
+        "invoiceCount": 1681,
+        "customerCount": 1057
+      },
+      {
+        "month": "2010-04",
+        "monthlyRevenue": 678875.25,
+        "totalQuantity": 366705,
+        "invoiceCount": 1462,
+        "customerCount": 942
+      },
+      {
+        "month": "2010-05",
+        "monthlyRevenue": 657705.5,
+        "totalQuantity": 395868,
+        "invoiceCount": 1500,
+        "customerCount": 966
+      },
+      {
+        "month": "2010-06",
+        "monthlyRevenue": 749537.31,
+        "totalQuantity": 406820,
+        "invoiceCount": 1645,
+        "customerCount": 1041
+      },
+      {
+        "month": "2010-07",
+        "monthlyRevenue": 648810.27,
+        "totalQuantity": 337895,
+        "invoiceCount": 1529,
+        "customerCount": 928
+      },
+      {
+        "month": "2010-08",
+        "monthlyRevenue": 695251.91,
+        "totalQuantity": 472380,
+        "invoiceCount": 1425,
+        "customerCount": 911
+      },
+      {
+        "month": "2010-09",
+        "monthlyRevenue": 921696.99,
+        "totalQuantity": 583864,
+        "invoiceCount": 1839,
+        "customerCount": 1145
+      },
+      {
+        "month": "2010-10",
+        "monthlyRevenue": 1161902.22,
+        "totalQuantity": 619996,
+        "invoiceCount": 2301,
+        "customerCount": 1497
+      },
+      {
+        "month": "2010-11",
+        "monthlyRevenue": 1464293.14,
+        "totalQuantity": 725161,
+        "invoiceCount": 2747,
+        "customerCount": 1607
+      },
+      {
+        "month": "2010-12",
+        "monthlyRevenue": 437631.02,
+        "totalQuantity": 180220,
+        "invoiceCount": 834,
+        "customerCount": 573
+      }
+    ],
+    "all_top20_customers": [
+      {
+        "customerID": 18102,
+        "totalRevenue": 349164.35,
+        "totalQuantity": 124216,
+        "purchaseCount": 89,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 14646,
+        "totalRevenue": 248396.5,
+        "totalQuantity": 170278,
+        "purchaseCount": 78,
+        "country": "Netherlands",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 14156,
+        "totalRevenue": 196549.74,
+        "totalQuantity": 108105,
+        "purchaseCount": 102,
+        "country": "EIRE",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 14911,
+        "totalRevenue": 152121.22,
+        "totalQuantity": 69709,
+        "purchaseCount": 205,
+        "country": "EIRE",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 13694,
+        "totalRevenue": 131443.19,
+        "totalQuantity": 125893,
+        "purchaseCount": 94,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 17511,
+        "totalRevenue": 84541.17,
+        "totalQuantity": 55107,
+        "purchaseCount": 31,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 15061,
+        "totalRevenue": 83284.38,
+        "totalQuantity": 51791,
+        "purchaseCount": 86,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 16684,
+        "totalRevenue": 80489.21,
+        "totalQuantity": 54555,
+        "purchaseCount": 27,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 16754,
+        "totalRevenue": 65500.07,
+        "totalQuantity": 63551,
+        "purchaseCount": 29,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 17949,
+        "totalRevenue": 60117.6,
+        "totalQuantity": 30112,
+        "purchaseCount": 74,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 13089,
+        "totalRevenue": 57885.45,
+        "totalQuantity": 29125,
+        "purchaseCount": 109,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 15311,
+        "totalRevenue": 55942.74,
+        "totalQuantity": 32784,
+        "purchaseCount": 121,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 17450,
+        "totalRevenue": 52422.3,
+        "totalQuantity": 14727,
+        "purchaseCount": 7,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 17850,
+        "totalRevenue": 51208.87,
+        "totalQuantity": 21052,
+        "purchaseCount": 155,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 12931,
+        "totalRevenue": 50291.38,
+        "totalQuantity": 34902,
+        "purchaseCount": 42,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 13093,
+        "totalRevenue": 47111.18,
+        "totalQuantity": 22266,
+        "purchaseCount": 48,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 16029,
+        "totalRevenue": 41184.3,
+        "totalQuantity": 16278,
+        "purchaseCount": 47,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 15838,
+        "totalRevenue": 40519.92,
+        "totalQuantity": 46296,
+        "purchaseCount": 16,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 14298,
+        "totalRevenue": 39667.19,
+        "totalQuantity": 41929,
+        "purchaseCount": 38,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      },
+      {
+        "customerID": 13798,
+        "totalRevenue": 38683.02,
+        "totalQuantity": 24399,
+        "purchaseCount": 54,
+        "country": "United Kingdom",
+        "customerType": "Repeat Customer"
+      }
+    ],
+    "repeat_customers": {
+      "totalCustomers": 4312,
+      "repeatCustomers": 2893,
+      "oneTimeCustomers": 1419,
+      "repeatCustomerPercentage": 67.09,
+      "repeatCustomerRevenue": 8301929.26,
+      "oneTimeCustomerRevenue": 496304.47
+    },
+    "customer_revenue_total": 8798233.73,
+    "missing_customer_id_revenue": 1473528.92,
+    "country_revenue_total": 10271762.65,
+    "monthly_revenue_total": 10271762.65,
+    "observed_mongodb_results_match": true
+  }
+}

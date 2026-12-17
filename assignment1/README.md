@@ -22,9 +22,37 @@ This repository contains the datasets, Python cleaning pipeline, MongoDB shell s
 
 ## How to Run
 
-### 1. Run the Python Cleaning Pipeline
-Requires Python 3.x (no external packages needed):
+Run the commands from the `assignment1/` folder. Python 3 and a MongoDB connection are required; no Python packages need to be installed.
 
+### 1. Reproduce the cleaning and validation results
+
+```bash
+python3 clean_orders.py
+```
+
+This reads `coffee_orders.json` and writes `coffee_orders_clean.json` and `cleaning_results.json`. Expected results: 100 orders retained, 100 unique order IDs, 73 Completed, 16 Pending, 11 Cancelled, and 10 unknown customer names.
+
+### 2. Import the raw data into MongoDB
+
+Use MongoDB Compass to create the `CoffeeShopDB` database and the `orders` collection, then import `coffee_orders.json` as JSON. Alternatively, run this terminal command, substituting your locally stored connection string without committing it:
+
+```bash
+mongoimport --uri "$MONGODB_URI" --db CoffeeShopDB --collection orders --jsonArray --file coffee_orders.json
+```
+
+Start with a fresh collection so that repeated imports do not duplicate records. The raw dataset must be imported for the before/after checks; do not import both source and cleaned datasets into this collection.
+
+### 3. Run the MongoDB commands
+
+Open a connected MongoDB Compass shell (`mongosh`). Run the commands in `mongo_commands.js` in order: database selection, before counts, normalization, validation, queries Q1–Q6, and finally the insertion example. To select the database in the interactive shell, run `use CoffeeShopDB`.
+
+Expected results before the optional final insertion: 16 Pending orders, 11 Cancelled orders, 100 orders with an embedded Downtown location, and zero duplicate order IDs. Query screenshots are included in `Assignment 1 Screenshots/`.
+
+The final `insertOne` is a demonstration of insertion and adds a new record; it should not be included in the 100-row validation run. Re-import the raw dataset into a fresh collection before repeating the cleaning workflow.
+
+### Limitations
+
+The dataset is synthetic, contains one shop, and has no separate customer collection. Names are not guaranteed unique identifiers; the `Unknown Customer` label groups unidentified orders, not one real customer. The supplied Python script validates date format, not real-world calendar validity.
 
 ## AI Usage
 

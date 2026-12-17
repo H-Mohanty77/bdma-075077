@@ -1,45 +1,58 @@
 # Online Retail II Business Analytics (MongoDB)
 
-This project analyzes the **Online Retail II (2009–2010)** dataset using **MongoDB** and its Aggregation Framework to answer two core business questions:
-
-1. **Sales Performance:** How does revenue perform across different countries and months?
-2. **Customer Behavior:** Who are the highest-value customers, and how much revenue comes from repeat buyers?
-
-**Author:** Himanshu Mohanty  
+**Author:** Himanshu Mohanty | **Roll No.:** 075077 | **Section:** L  
 **Database:** `OnlineRetailDB` | **Collection:** `retail_transactions`
 
-## 🧹 Dataset & Cleaning Summary
+## Business problems
 
-* **Original Records:** 525,461
-* **Cleaned Records Imported:** 504,730
-* **Cleaning Steps:**
-  * Removed duplicate rows (6,865), cancelled orders (10,182), and invalid dates/prices/quantities (3,684).
-  * Retained rows with missing `Customer ID` (103,814) for general sales queries, while filtering them out for customer-level analysis.
-  * Standardized `InvoiceDate` and added a calculated `Revenue` field (`Quantity × Price`).
+1. **Sales performance:** How does revenue perform across countries and months? The sales and planning team uses the positive-sale transaction lines to prioritise markets and plan inventory and promotion. Metrics: revenue (GBP), units, distinct invoices and identified customers, during 1 Dec 2009–9 Dec 2010.
+2. **Customer behaviour:** Which identified customers generate the most revenue, and how much do repeat buyers contribute? The marketing and retention team uses revenue and distinct invoice count to prioritise customers. A repeat customer has more than one distinct invoice in the observed period.
 
-## 📊 Queries & Key Insights
+## Dataset and cleaning
 
-1. **Overall Sales Performance (`01_overall_sales_analysis.js`)**  
-   Calculates total records, revenue, units sold, average price, and unique customers.
+Source: Chen, D. (2012). [Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii), UCI Machine Learning Repository (DOI: 10.24432/C5CG6D, CC BY 4.0). Use the worksheet `Year 2009-2010`. One record represents one product line on an invoice. A customer may have several invoices and each invoice may contain several product lines.
 
-2. **Country-Wise Sales (`02_country_wise_sales.js`)**  
-   Groups sales by country. The **United Kingdom** is the dominant market (£1.65M+ in sample output), followed by **EIRE** and the **Netherlands**.
+- Raw records: 525,461.
+- Removed: 6,865 exact duplicates, 10,182 cancellation lines, and 3,684 invalid rows.
+- Cleaned records: **504,730**.
+- Missing Customer IDs: 103,814 rows retained for sales analysis, excluded for customer-level analysis.
+- Revenue = Quantity × Price, rounded to two decimal places. All prices and revenues are in GBP.
 
-3. **Monthly Sales Trend (`03_monthly_sales_trend.js`)**  
-   Tracks revenue by month (`YYYY-MM`), showing a post-holiday dip from **Dec 2009** (£822K) through **Jan 2010** (£651K) and **Feb 2010** (£524K).
+`clean_retail.py`, `cleaning_log.md`, `cleaning_results.json` and `requirements.txt` provide tested cleaning steps and before/after evidence. The existing ZIP contains the cleaned CSV, not the original UCI workbook.
 
-4. **Top 20 Customers (`04_top_customers.js`)**  
-   Ranks identified buyers by total spend and classifies them as *Repeat* or *One-time* customers. **Customer 18102 (UK)** leads in revenue.
+## Full MongoDB results (verified against the clean data)
 
-5. **Repeat Customer Analysis (`05_repeat_customer_analysis.js`)**  
-   Compares repeat buyers (`> 1` invoice) against one-time buyers (`1` invoice). Repeat customers account for **~47%** of identified buyers but generate over **82%** of customer revenue.
+All five submitted pipelines were rerun on the complete collection in the connected MongoDB shell on **17 December 2026**. `countDocuments({})` and the overall query both returned **504,730**. Country and month revenues each reconcile to £10,271,762.65, matching the cleaned CSV.
 
-## 🚀 How to Run
+| Overall metric | Verified value |
+|---|---:|
+| Transaction lines | 504,730 |
+| Total revenue | £10,271,762.65 |
+| Quantity | 5,812,947 |
+| Average unit price (unweighted) | £4.27 |
+| Identified customers | 4,312 |
 
-1. Open **MongoDB Compass** and create a database named `OnlineRetailDB` with a collection named `retail_transactions`.
-2. Import `online_retail_2009_2010.csv` into the collection.
-3. Go to the **Aggregations** tab, paste any pipeline from the query files, and run it. *(Note: Turn off Compass preview sampling to run queries across all 504,730 documents).*
+| Query | Key result and interpretation |
+|---|---|
+| `01_overall_sales_analysis.js` | The full collection generated £10,271,762.65 in sales revenue. |
+| `02_country_wise_sales.js` | United Kingdom: £8,812,311.82 (85.79% of overall sales); EIRE: £380,909.57; Netherlands: £268,784.35. The business should maintain UK service levels and assess other market opportunities. |
+| `03_monthly_sales_trend.js` | 13 months; revenue was highest in Nov 2010 (£1,464,293.14). Dec 2010 is partial, so do not compare it directly with full months. |
+| `04_top_customers.js` | Customer 18102 leads (£349,164.35), followed by 14646 and 14156. Prioritise high-value buyers for retention initiatives. |
+| `05_repeat_customer_analysis.js` | 2,893 of 4,312 identified customers are repeat buyers (67.09%); their revenue is £8,301,929.26, or 94.36% of identified-customer revenue (£8,798,233.73). |
+
+`mongodb_verified_results.json` records the observed live outputs and the independent reconciliation of every query against the cleaned CSV. `Assigment 2.docx` includes the updated analysis and limitations. The original screenshots are retained only as **historical preview evidence**, not the full-data result; the older 100,000-row preview and 47% repeat figure are superseded.
+
+## How to run
+
+1. To reproduce cleaning, download the original UCI workbook or UCI ZIP using the source link and follow `cleaning_log.md`. Or extract the provided `online_retail_2009_2010.zip` to access the existing cleaned CSV.
+2. In MongoDB Compass, create or select `OnlineRetailDB.retail_transactions` and import the cleaned CSV once. Ensure `Quantity`, `Price` and `Revenue` are numeric, and missing Customer IDs are null or absent, not empty strings. Verify `countDocuments({})` returns 504,730.
+3. Open the connected MongoDB shell. Each of the five `.js` files contains a complete aggregation command. Paste and run one script at a time in the shell. Alternatively, in a connected standalone `mongosh`, run `load("01_overall_sales_analysis.js")` from this folder, and repeat for files 02–05. Do not commit connection strings. In the Compass Aggregations editor, paste only the pipeline array and click **Run** rather than relying on the preview.
+4. Reconcile the outputs against the above totals and `mongodb_verified_results.json`.
+
+## Limitations
+
+The data covers historical positive sales only and excludes cancellations and nonpositive quantities/prices. Missing customer IDs restrict customer-level analysis. Repeat purchasing measures only the observed period, not lifetime loyalty; identified-customer revenue is the denominator of repeat revenue share. December 2010 is partial, and no profit, costs or causal effects are measured.
 
 ## AI Usage
 
-ChatGPT was used to convert the existing MongoDB queries into runnable JavaScript files and develop and test the data cleaning and validation script.
+ChatGPT assisted with converting the existing MongoDB queries into runnable JavaScript files, developing and testing data cleaning/validation, rerunning the five queries against the full collection, reconciling the results with the CSV, and updating the documentation.
