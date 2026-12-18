@@ -1,6 +1,6 @@
 # Business Data Management & Analytics (BDMA)
 
-A collection of coursework and practical exercises for **Business Data Management & Analytics**. This repository brings together two MongoDB-focused assignments covering data preparation, database operations, and business analytics.
+Coursework repository for **Business Data Management & Analytics**, containing two practical assignments built around MongoDB, data preparation, and business analysis.
 
 **Student:** Himanshu Mohanty  
 **Roll Number:** 075077  
@@ -8,38 +8,63 @@ A collection of coursework and practical exercises for **Business Data Managemen
 
 ---
 
-## Repository Overview
+## Projects at a glance
 
-| Assignment | Focus | What it covers |
+| Project | Dataset | Main focus |
 |---|---|---|
-| [Assignment 1 – MongoDB Basics & Data Preparation](./assignment1/) | Coffee shop orders | JSON data auditing and cleaning, MongoDB document structure, CRUD operations, filtering, sorting, and aggregation. |
-| [Assignment 2 – Online Retail II Business Analytics](./assignment2/) | Online retail transactions | Large-scale data cleaning and MongoDB aggregation to analyse overall sales, country performance, monthly trends, top customers, and repeat purchasing. |
+| [Assignment 1 – MongoDB Basics & Data Preparation](./assignment1/) | 100 synthetic coffee shop orders | Data quality checks, cleaning, document modelling, CRUD operations, queries, and aggregation |
+| [Assignment 2 – Online Retail II Business Analytics](./assignment2/) | UCI Online Retail II, 2009–2010 worksheet | Large-scale transaction cleaning, sales performance, country and monthly analysis, and customer behaviour |
 
-## Assignment Details
+## Assignment 1: MongoDB Basics & Data Preparation
 
-### 1. MongoDB Basics & Data Preparation
+The first assignment uses a synthetic coffee shop orders dataset to demonstrate how raw data issues can be identified, corrected, and validated before database analysis.
 
-Works with a 100-record coffee shop orders dataset.
+**What it covers**
+- Auditing duplicate order IDs, inconsistent order-status values, and missing customer names.
+- Cleaning and validating JSON data with Python.
+- Importing documents into MongoDB and performing updates, inserts, filtering, projection, sorting, and aggregation.
+- Considering embedded versus referenced document relationships.
 
-- Identifies and resolves duplicate order IDs, inconsistent order-status values, and missing customer names.
-- Includes a Python cleaning and validation script.
-- Demonstrates MongoDB queries, updates, inserts, and aggregation.
-- Includes the assignment report and execution screenshots.
+**Cleaning outcome:** all 100 orders are retained, with 100 unique order IDs, standardized status labels (73 Completed, 16 Pending, 11 Cancelled), and no missing customer-name values after imputation.
 
-**Start here:** [Assignment 1 README](./assignment1/README.md)
+**Explore:** [Assignment 1 README](./assignment1/README.md) · [Cleaning script](./assignment1/clean_orders.py) · [MongoDB commands](./assignment1/mongo_commands.js)
 
-### 2. Online Retail II Business Analytics
+## Assignment 2: Online Retail II Business Analytics
 
-Analyses the 2009–2010 period of the UCI Online Retail II dataset.
+The second assignment analyses the **2009–2010 worksheet** from the UCI Online Retail II dataset. It uses MongoDB aggregation pipelines to answer sales and customer-behaviour questions.
 
-- Cleans and validates retail transaction data.
-- Uses MongoDB aggregation pipelines to calculate sales and customer metrics.
-- Examines overall revenue, country-wise performance, monthly sales trends, top customers, and repeat-customer behaviour.
-- Includes query scripts, cleaning evidence, verified results, documentation, and screenshots.
+**Business questions**
+- How do sales perform across countries and months?
+- Which identified customers generate the most revenue?
+- How much revenue comes from repeat customers?
 
-**Start here:** [Assignment 2 README](./assignment2/README.md)
+**Data preparation**
+- Raw records: 525,461.
+- Removed exact duplicates, cancellation lines, and invalid rows.
+- Cleaned transaction lines: **504,730**.
+- Rows with missing Customer IDs are retained for sales analysis and excluded from customer-level analysis.
 
-## Repository Structure
+**Verified results** (full-dataset MongoDB execution, 17 December 2026)
+
+| Metric | Result |
+|---|---:|
+| Transaction lines | 504,730 |
+| Total revenue | £10,271,762.65 |
+| Quantity sold | 5,812,947 |
+| Average unit price (unweighted) | £4.27 |
+| Identified customers | 4,312 |
+| Repeat identified customers | 2,893 (67.09%) |
+
+**Selected insights**
+- The United Kingdom contributed **85.79%** of overall sales (£8,812,311.82).
+- November 2010 was the highest-revenue month (£1,464,293.14); December 2010 is a partial month.
+- Repeat customers generated £8,301,929.26, or **94.36% of identified-customer revenue**.
+
+These figures are based on positive-sale transaction lines and the documented cleaning rules. They describe the observed period, not lifetime customer behaviour or business profitability.
+
+**Explore:** [Assignment 2 README](./assignment2/README.md) · [Cleaning script](./assignment2/clean_retail.py) · [Cleaning log](./assignment2/cleaning_log.md) · [Verified MongoDB results](./assignment2/mongodb_verified_results.json)
+
+## Repository structure
 
 ```text
 bdma-075077/
@@ -71,34 +96,34 @@ bdma-075077/
 └── README.md
 ```
 
-*The folders also contain supporting datasets and other assignment files.*
+The assignment folders also contain supporting datasets, reports, screenshots, and other evidence files.
 
-## Tools & Technologies
+## Tools and technologies
 
 - **MongoDB / mongosh** – document database operations and aggregation pipelines
+- **MongoDB Compass** – database import, inspection, and query execution
 - **Python 3** – data cleaning, transformation, and validation
 - **JavaScript** – MongoDB query and aggregation scripts
 - **JSON / CSV** – data storage and exchange
-- **MongoDB Compass** – database import and query execution
 
-## Getting Started
+## Getting started
 
-1. Clone this repository:
+1. Clone the repository:
    ```bash
    git clone https://github.com/H-Mohanty77/bdma-075077.git
    cd bdma-075077
    ```
-2. Open the assignment folder you want to explore.
-3. Read its README for dataset details, prerequisites, instructions, and expected outputs.
-4. Follow the relevant Python and MongoDB instructions in that assignment's documentation.
+2. Choose `assignment1/` or `assignment2/`.
+3. Read that folder's README for prerequisites, dataset details, setup steps, and expected outputs.
+4. Follow its instructions to run the Python cleaning script and MongoDB queries.
 
-Each assignment is self-contained and has its own setup instructions. In particular, use the relevant assignment README before importing data or running scripts. Keep database connection strings and credentials out of committed files.
+Each assignment has its own workflow. For Assignment 2, use the supplied cleaned CSV or follow its cleaning log to prepare the data before importing it. Keep database connection strings and credentials out of committed files.
 
-## Notes
+## Notes and limitations
 
-- Assignment 1 uses a synthetic coffee shop dataset.
-- Assignment 2 uses the UCI Online Retail II dataset; its source, licence, cleaning approach, metrics, and limitations are documented in the assignment folder.
-- Screenshots and reports are included as supporting evidence of the work.
+- Assignment 1 uses a synthetic, single-shop dataset; the `Unknown Customer` label does not identify one real person.
+- Assignment 2 uses historical UCI Online Retail II data. Missing customer IDs limit customer-level analysis; December 2010 is partial; and the analysis does not measure costs, profit, or causal effects.
+- Refer to each assignment README for dataset attribution, detailed methodology, validation evidence, and limitations.
 
 ---
 
