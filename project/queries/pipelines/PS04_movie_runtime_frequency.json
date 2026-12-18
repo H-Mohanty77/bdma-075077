@@ -1,0 +1,30 @@
+[
+  {
+    "$match": {
+      "type": "Movie",
+      "duration_minutes": {
+        "$type": "number"
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$duration_minutes",
+      "totalTitles": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "value": "$_id",
+      "totalTitles": 1
+    }
+  },
+  {
+    "$sort": {
+      "value": 1
+    }
+  }
+]

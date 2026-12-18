@@ -1,0 +1,111 @@
+[
+  {
+    "$match": {
+      "type": "Movie",
+      "added_year": {
+        "$gte": 2018,
+        "$lte": 2021
+      },
+      "countries": {
+        "$type": "string"
+      },
+      "genres": {
+        "$type": "string"
+      }
+    }
+  },
+  {
+    "$project": {
+      "country": {
+        "$split": [
+          "$countries",
+          ","
+        ]
+      },
+      "genre": {
+        "$split": [
+          "$genres",
+          ","
+        ]
+      }
+    }
+  },
+  {
+    "$unwind": "$country"
+  },
+  {
+    "$unwind": "$genre"
+  },
+  {
+    "$set": {
+      "country": {
+        "$trim": {
+          "input": "$country"
+        }
+      },
+      "genre": {
+        "$trim": {
+          "input": "$genre"
+        }
+      }
+    }
+  },
+  {
+    "$match": {
+      "country": {
+        "$in": [
+          "United States",
+          "India",
+          "United Kingdom",
+          "Canada",
+          "France"
+        ]
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": {
+        "country": "$country",
+        "genre": "$genre"
+      },
+      "totalTitles": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$_id.genre",
+      "total": {
+        "$sum": "$totalTitles"
+      },
+      "countries": {
+        "$push": {
+          "country": "$_id.country",
+          "totalTitles": "$totalTitles"
+        }
+      }
+    }
+  },
+  {
+    "$sort": {
+      "total": -1,
+      "_id": 1
+    }
+  },
+  {
+    "$limit": 5
+  },
+  {
+    "$unwind": "$countries"
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "genre": "$_id",
+      "country": "$countries.country",
+      "totalTitles": "$countries.totalTitles"
+    }
+  }
+]

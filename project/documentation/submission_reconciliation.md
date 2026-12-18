@@ -1,0 +1,11 @@
+# Final submission reconciliation
+
+The group presentation and analytical report are preserved as supplied. The current repository's cleaned JSONL, cleaning log, data dictionary, exact query pipelines, dashboard and live verification output take precedence where the earlier materials describe a proposed design or older cleaning decisions.
+
+- **Schema:** Presentation slide 5 illustrates array-valued country/genre fields. In the canonical imported collection, the fields are actually `countries` and `genres` (comma-separated strings; countries may be null). Use the sample document / types defined in the repository data dictionary and the submitted split/trim/unwind pipelines.
+- **Data cleaning:** Earlier report section 2.2 lists five title mismatches. The final independent raw-source/workbook audit finds eight literal title text differences (four non-breaking-space differences and four spreadsheet-style formatting differences); all 8,807 IDs match. The regenerated dataset keeps original title text.
+- **Dashboard implementation:** The report describes proposed dashboard charts and CSV-based figures. For this submission, the actual live dashboard and screenshot show five KPIs, a format donut, 15-minute movie runtime bins, TV season counts, and two PS05 charts. The PS05 charts show the format mix across the five leading countries and five leading movie genres in those countries for titles added 2018–2021. Other proposed group charts are not claimed to have been implemented in this individual contribution.
+- **Verification:** The exported live MongoDB results match the independent cleaned-JSONL reference calculations on all eight verification checks. This is not a claim that the other teammates' PS01–PS03 pipelines or dashboard charts were executed here.
+- **Scope:** The historical catalogue snapshot is not Netflix's present catalogue or audience behaviour. Counts represent titles or title-category associations, not viewing, demand or revenue. The existing group materials support the wider project, while this repository contribution is limited to PS04 and the shared PS05.
+
+See [README](../README.md), [cleaning log](cleaning_log.md), [live export](../results/mongodb_live_results.json), and [dashboard evidence](../dashboard/Netflix_Dashboard.webp).

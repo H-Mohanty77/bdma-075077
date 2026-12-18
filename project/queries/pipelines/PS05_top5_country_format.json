@@ -1,0 +1,103 @@
+[
+  {
+    "$match": {
+      "countries": {
+        "$type": "string"
+      }
+    }
+  },
+  {
+    "$project": {
+      "type": 1,
+      "country": {
+        "$split": [
+          "$countries",
+          ","
+        ]
+      }
+    }
+  },
+  {
+    "$unwind": "$country"
+  },
+  {
+    "$set": {
+      "country": {
+        "$trim": {
+          "input": "$country"
+        }
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$country",
+      "total": {
+        "$sum": 1
+      },
+      "movies": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                "$type",
+                "Movie"
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      },
+      "tvShows": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                "$type",
+                "TV Show"
+              ]
+            },
+            1,
+            0
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$sort": {
+      "total": -1,
+      "_id": 1
+    }
+  },
+  {
+    "$limit": 5
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "country": "$_id",
+      "formats": [
+        {
+          "contentType": "Movie",
+          "totalTitles": "$movies"
+        },
+        {
+          "contentType": "TV Show",
+          "totalTitles": "$tvShows"
+        }
+      ]
+    }
+  },
+  {
+    "$unwind": "$formats"
+  },
+  {
+    "$project": {
+      "country": 1,
+      "contentType": "$formats.contentType",
+      "totalTitles": "$formats.totalTitles"
+    }
+  }
+]

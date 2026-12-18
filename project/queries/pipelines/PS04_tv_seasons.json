@@ -1,0 +1,30 @@
+[
+  {
+    "$match": {
+      "type": "TV Show",
+      "season_count": {
+        "$type": "number"
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$season_count",
+      "totalTitles": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "value": "$_id",
+      "totalTitles": 1
+    }
+  },
+  {
+    "$sort": {
+      "value": 1
+    }
+  }
+]

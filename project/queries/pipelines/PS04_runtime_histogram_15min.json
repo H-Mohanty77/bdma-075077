@@ -1,0 +1,53 @@
+[
+  {
+    "$match": {
+      "type": "Movie",
+      "duration_minutes": {
+        "$type": "number"
+      }
+    }
+  },
+  {
+    "$set": {
+      "binStart": {
+        "$multiply": [
+          {
+            "$floor": {
+              "$divide": [
+                "$duration_minutes",
+                15
+              ]
+            }
+          },
+          15
+        ]
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$binStart",
+      "totalTitles": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "binStart": "$_id",
+      "binEnd": {
+        "$add": [
+          "$_id",
+          15
+        ]
+      },
+      "totalTitles": 1
+    }
+  },
+  {
+    "$sort": {
+      "binStart": 1
+    }
+  }
+]
